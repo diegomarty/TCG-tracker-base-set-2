@@ -13,7 +13,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Alakazam-B21",
    "idProduct": 273924,
    "guide": {
-    "avg": 37.22,
+    "avg": 42.42,
     "low": 12,
     "trend": 30.55,
     "avg1": 29,
@@ -55,7 +55,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Chansey-B23",
    "idProduct": 273926,
    "guide": {
-    "avg": 14.79,
+    "avg": 13.62,
     "low": 2.8,
     "trend": 11.25,
     "avg1": 12,
@@ -78,10 +78,10 @@
    "guide": {
     "avg": 231.16,
     "low": 129,
-    "trend": 235.56,
-    "avg1": 160,
-    "avg7": 220.99,
-    "avg30": 345.98
+    "trend": 204.3,
+    "avg1": 110,
+    "avg7": 219.21,
+    "avg30": 341.7
    }
   },
   "base4-5": {
@@ -98,7 +98,7 @@
    "idProduct": 273928,
    "guide": {
     "avg": 20.29,
-    "low": 5.24,
+    "low": 5.25,
     "trend": 18.4,
     "avg1": 13.99,
     "avg7": 20.86,
@@ -118,7 +118,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Clefairy-B26",
    "idProduct": 273929,
    "guide": {
-    "avg": 12.37,
+    "avg": 12.49,
     "low": 3.99,
     "trend": 9.49,
     "avg1": 6,
@@ -162,10 +162,10 @@
    "guide": {
     "avg": 29.01,
     "low": 6.75,
-    "trend": 33.07,
-    "avg1": 17.99,
-    "avg7": 35,
-    "avg30": 28.22
+    "trend": 32.12,
+    "avg1": 11.11,
+    "avg7": 32.35,
+    "avg30": 27.7
    }
   },
   "base4-9": {
@@ -183,10 +183,10 @@
    "guide": {
     "avg": 19.72,
     "low": 6.99,
-    "trend": 17.95,
-    "avg1": 15.95,
-    "avg7": 19.33,
-    "avg30": 20.37
+    "trend": 16.41,
+    "avg1": 12,
+    "avg7": 14.12,
+    "avg30": 20.47
    }
   },
   "base4-10": {
@@ -202,7 +202,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Mewtwo-B210",
    "idProduct": 273933,
    "guide": {
-    "avg": 49.99,
+    "avg": 49.28,
     "low": 15.99,
     "trend": 49.61,
     "avg1": 49.95,
@@ -223,12 +223,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Nidoking-B211",
    "idProduct": 273934,
    "guide": {
-    "avg": 20.3,
+    "avg": 20.28,
     "low": 5.98,
-    "trend": 14.57,
+    "trend": 15.32,
     "avg1": 19.99,
-    "avg7": 20.58,
-    "avg30": 24.23
+    "avg7": 21.1,
+    "avg30": 23.72
    }
   },
   "base4-12": {
@@ -244,8 +244,8 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Nidoqueen-B212",
    "idProduct": 273935,
    "guide": {
-    "avg": 19.14,
-    "low": 9,
+    "avg": 22.11,
+    "low": 6.99,
     "trend": 19.08,
     "avg1": 35,
     "avg7": 20.62,
@@ -268,9 +268,9 @@
     "avg": 23.72,
     "low": 6,
     "trend": 0.02,
-    "avg1": 37.99,
-    "avg7": 28.42,
-    "avg30": 87.96
+    "avg1": 6,
+    "avg7": 23.37,
+    "avg30": 88.68
    }
   },
   "base4-14": {
@@ -307,8 +307,8 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Poliwrath-B215",
    "idProduct": 273938,
    "guide": {
-    "avg": 13.19,
-    "low": 4,
+    "avg": 12.11,
+    "low": 2.5,
     "trend": 13.26,
     "avg1": 10.5,
     "avg7": 10.89,
@@ -330,10 +330,10 @@
    "guide": {
     "avg": 32.48,
     "low": 4.99,
-    "trend": 38.61,
-    "avg1": 17,
-    "avg7": 32.42,
-    "avg30": 40.72
+    "trend": 34.97,
+    "avg1": 9,
+    "avg7": 32.48,
+    "avg30": 39.37
    }
   },
   "base4-17": {
@@ -349,12 +349,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Scyther-B217",
    "idProduct": 273940,
    "guide": {
-    "avg": 23.25,
+    "avg": 23.23,
     "low": 9,
-    "trend": 19.4,
-    "avg1": 19.95,
-    "avg7": 25.39,
-    "avg30": 27.39
+    "trend": 21.29,
+    "avg1": 14.5,
+    "avg7": 23.18,
+    "avg30": 25.31
    }
   },
   "base4-18": {
@@ -370,7 +370,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Venusaur-B218",
    "idProduct": 273941,
    "guide": {
-    "avg": 97.39,
+    "avg": 94.1,
     "low": 24.9,
     "trend": 93.12,
     "avg1": 54,
@@ -391,12 +391,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Wigglytuff-B219",
    "idProduct": 273942,
    "guide": {
-    "avg": 14.37,
+    "avg": 10.94,
     "low": 2.98,
-    "trend": 11.26,
-    "avg1": 12,
-    "avg7": 10.78,
-    "avg30": 13.37
+    "trend": 10.53,
+    "avg1": 6.08,
+    "avg7": 9.81,
+    "avg30": 13.05
    }
   },
   "base4-20": {
@@ -433,7 +433,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Beedrill-B221",
    "idProduct": 273944,
    "guide": {
-    "avg": 2.69,
+    "avg": 2.57,
     "low": 0.2,
     "trend": 2.18,
     "avg1": 1.69,
@@ -454,7 +454,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Dragonair-B222",
    "idProduct": 273945,
    "guide": {
-    "avg": 8.44,
+    "avg": 8.19,
     "low": 2.95,
     "trend": 6.63,
     "avg1": 2.45,
@@ -475,7 +475,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Dugtrio-B223",
    "idProduct": 273946,
    "guide": {
-    "avg": 3.8,
+    "avg": 3.53,
     "low": 0.3,
     "trend": 3.63,
     "avg1": 3.39,
@@ -541,9 +541,9 @@
     "avg": 4.21,
     "low": 1,
     "trend": 4.13,
-    "avg1": 2.99,
-    "avg7": 4.37,
-    "avg30": 3.88
+    "avg1": 2.75,
+    "avg7": 3.26,
+    "avg30": 3.76
    }
   },
   "base4-27": {
@@ -559,7 +559,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Mr-Mime-B227",
    "idProduct": 273950,
    "guide": {
-    "avg": 6.61,
+    "avg": 6.52,
     "low": 1.5,
     "trend": 5.98,
     "avg1": 2.19,
@@ -580,12 +580,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Pidgeotto-B228",
    "idProduct": 273951,
    "guide": {
-    "avg": 4.07,
+    "avg": 4.65,
     "low": 0.5,
-    "trend": 3.69,
-    "avg1": 4.29,
-    "avg7": 4,
-    "avg30": 5.14
+    "trend": 4.51,
+    "avg1": 9.95,
+    "avg7": 4.77,
+    "avg30": 5.21
    }
   },
   "base4-29": {
@@ -643,7 +643,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Venomoth-B231",
    "idProduct": 273954,
    "guide": {
-    "avg": 4.07,
+    "avg": 3.83,
     "low": 0.9,
     "trend": 3.24,
     "avg1": 2.1,
@@ -685,7 +685,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Arcanine-B233",
    "idProduct": 273956,
    "guide": {
-    "avg": 4.45,
+    "avg": 3.75,
     "low": 0.3,
     "trend": 3.93,
     "avg1": 2.97,
@@ -706,7 +706,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Butterfree-B234",
    "idProduct": 273957,
    "guide": {
-    "avg": 2.33,
+    "avg": 2.02,
     "low": 0.3,
     "trend": 1.63,
     "avg1": 2.87,
@@ -727,12 +727,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Charmeleon-B235",
    "idProduct": 273958,
    "guide": {
-    "avg": 1.68,
+    "avg": 2.18,
     "low": 0.35,
-    "trend": 1.86,
-    "avg1": 1.99,
-    "avg7": 2.04,
-    "avg30": 2.12
+    "trend": 1.91,
+    "avg1": 1.6,
+    "avg7": 1.87,
+    "avg30": 2.07
    }
   },
   "base4-36": {
@@ -748,7 +748,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Dewgong-B236",
    "idProduct": 273959,
    "guide": {
-    "avg": 2.13,
+    "avg": 2.03,
     "low": 0.4,
     "trend": 1.7,
     "avg1": 1.07,
@@ -790,7 +790,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Dratini-B238",
    "idProduct": 273961,
    "guide": {
-    "avg": 1.32,
+    "avg": 1.54,
     "low": 0.15,
     "trend": 1.73,
     "avg1": 2,
@@ -811,7 +811,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Exeggutor-B239",
    "idProduct": 273962,
    "guide": {
-    "avg": 1.6,
+    "avg": 1.3,
     "low": 0.3,
     "trend": 1.2,
     "avg1": 1.48,
@@ -832,12 +832,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Farfetchd-B240",
    "idProduct": 273963,
    "guide": {
-    "avg": 0.66,
+    "avg": 0.64,
     "low": 0.03,
-    "trend": 0.4,
-    "avg1": 0.48,
+    "trend": 0.49,
+    "avg1": 0.8,
     "avg7": 0.45,
-    "avg30": 0.62
+    "avg30": 0.6
    }
   },
   "base4-41": {
@@ -875,7 +875,7 @@
    "idProduct": 273965,
    "guide": {
     "avg": 1.73,
-    "low": 0.02,
+    "low": 0.35,
     "trend": 2.24,
     "avg1": 1.37,
     "avg7": 1.98,
@@ -895,7 +895,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Haunter-B243",
    "idProduct": 273966,
    "guide": {
-    "avg": 1.52,
+    "avg": 1.38,
     "low": 0.1,
     "trend": 1.49,
     "avg1": 0.5,
@@ -981,10 +981,10 @@
    "guide": {
     "avg": 0.62,
     "low": 0.15,
-    "trend": 0.43,
-    "avg1": 0.76,
+    "trend": 0.48,
+    "avg1": 0.45,
     "avg7": 0.57,
-    "avg30": 0.68
+    "avg30": 0.66
    }
   },
   "base4-48": {
@@ -1000,7 +1000,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Lickitung-B248",
    "idProduct": 273971,
    "guide": {
-    "avg": 1.43,
+    "avg": 1.52,
     "low": 0.25,
     "trend": 1.35,
     "avg1": 1.36,
@@ -1021,7 +1021,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Machoke-B249",
    "idProduct": 273972,
    "guide": {
-    "avg": 0.48,
+    "avg": 0.44,
     "low": 0.05,
     "trend": 0.45,
     "avg1": 0.63,
@@ -1042,12 +1042,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Magikarp-B250",
    "idProduct": 273973,
    "guide": {
-    "avg": 1.2,
+    "avg": 1.38,
     "low": 0.25,
     "trend": 0.96,
-    "avg1": 0.79,
-    "avg7": 1.18,
-    "avg30": 1.24
+    "avg1": 0.7,
+    "avg7": 0.92,
+    "avg30": 1.25
    }
   },
   "base4-51": {
@@ -1063,7 +1063,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Magmar-B251",
    "idProduct": 273974,
    "guide": {
-    "avg": 1.07,
+    "avg": 1.14,
     "low": 0.1,
     "trend": 0.94,
     "avg1": 1.02,
@@ -1084,11 +1084,11 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Marowak-B252",
    "idProduct": 273975,
    "guide": {
-    "avg": 1.66,
+    "avg": 1.59,
     "low": 0.2,
-    "trend": 1.52,
-    "avg1": 0.5,
-    "avg7": 1.33,
+    "trend": 1.57,
+    "avg1": 1.73,
+    "avg7": 1.4,
     "avg30": 1.62
    }
   },
@@ -1105,12 +1105,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Nidorina-B253",
    "idProduct": 273976,
    "guide": {
-    "avg": 0.69,
+    "avg": 0.81,
     "low": 0.1,
-    "trend": 0.94,
-    "avg1": 1.27,
-    "avg7": 0.81,
-    "avg30": 0.77
+    "trend": 1,
+    "avg1": 1,
+    "avg7": 0.82,
+    "avg30": 0.75
    }
   },
   "base4-54": {
@@ -1126,7 +1126,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Nidorino-B254",
    "idProduct": 273977,
    "guide": {
-    "avg": 1.65,
+    "avg": 1.54,
     "low": 0.3,
     "trend": 1.49,
     "avg1": 0.49,
@@ -1147,12 +1147,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Parasect-B255",
    "idProduct": 273978,
    "guide": {
-    "avg": 1.45,
+    "avg": 1.43,
     "low": 0.2,
-    "trend": 1.34,
-    "avg1": 2.75,
-    "avg7": 1.18,
-    "avg30": 1.45
+    "trend": 1.28,
+    "avg1": 0.6,
+    "avg7": 1.15,
+    "avg30": 1.4
    }
   },
   "base4-56": {
@@ -1170,10 +1170,10 @@
    "guide": {
     "avg": 2.08,
     "low": 0.29,
-    "trend": 2.11,
-    "avg1": 1.85,
-    "avg7": 1.93,
-    "avg30": 2.28
+    "trend": 2.3,
+    "avg1": 3.5,
+    "avg7": 2,
+    "avg30": 2.27
    }
   },
   "base4-57": {
@@ -1212,10 +1212,10 @@
    "guide": {
     "avg": 1.44,
     "low": 0.05,
-    "trend": 1.51,
-    "avg1": 2.95,
-    "avg7": 1.25,
-    "avg30": 1.46
+    "trend": 1.53,
+    "avg1": 1.99,
+    "avg7": 1.46,
+    "avg30": 1.5
    }
   },
   "base4-59": {
@@ -1231,12 +1231,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Rhydon-B259",
    "idProduct": 273982,
    "guide": {
-    "avg": 1.45,
+    "avg": 1.58,
     "low": 0.29,
-    "trend": 1.7,
-    "avg1": 1.7,
-    "avg7": 1.45,
-    "avg30": 1.5
+    "trend": 1.81,
+    "avg1": 1.94,
+    "avg7": 1.58,
+    "avg30": 1.48
    }
   },
   "base4-60": {
@@ -1254,10 +1254,10 @@
    "guide": {
     "avg": 0.63,
     "low": 0.05,
-    "trend": 0.5,
-    "avg1": 0.5,
-    "avg7": 0.48,
-    "avg30": 0.64
+    "trend": 0.54,
+    "avg1": 0.99,
+    "avg7": 0.49,
+    "avg30": 0.66
    }
   },
   "base4-61": {
@@ -1273,7 +1273,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Seel-B261",
    "idProduct": 273984,
    "guide": {
-    "avg": 0.61,
+    "avg": 0.63,
     "low": 0.02,
     "trend": 0.67,
     "avg1": 0.5,
@@ -1315,7 +1315,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Wartortle-B263",
    "idProduct": 273986,
    "guide": {
-    "avg": 1.38,
+    "avg": 1.8,
     "low": 0.15,
     "trend": 1.15,
     "avg1": 0.45,
@@ -1357,11 +1357,11 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Abra-B265",
    "idProduct": 273988,
    "guide": {
-    "avg": 0.46,
+    "avg": 1.6,
     "low": 0.09,
-    "trend": 0.37,
-    "avg1": 0.5,
-    "avg7": 0.45,
+    "trend": 0.51,
+    "avg1": 1.5,
+    "avg7": 0.51,
     "avg30": 0.5
    }
   },
@@ -1380,10 +1380,10 @@
    "guide": {
     "avg": 0.46,
     "low": 0.03,
-    "trend": 0.45,
-    "avg1": 0.56,
-    "avg7": 0.43,
-    "avg30": 0.54
+    "trend": 0.51,
+    "avg1": 0.75,
+    "avg7": 0.46,
+    "avg30": 0.46
    }
   },
   "base4-67": {
@@ -1399,7 +1399,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Bulbasaur-B267",
    "idProduct": 273990,
    "guide": {
-    "avg": 2.58,
+    "avg": 2.9,
     "low": 0.4,
     "trend": 2.79,
     "avg1": 1.69,
@@ -1420,11 +1420,11 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Caterpie-B268",
    "idProduct": 273991,
    "guide": {
-    "avg": 0.65,
+    "avg": 0.66,
     "low": 0.05,
-    "trend": 0.44,
-    "avg1": 0.75,
-    "avg7": 0.57,
+    "trend": 0.37,
+    "avg1": 0.4,
+    "avg7": 0.53,
     "avg30": 0.78
    }
   },
@@ -1441,7 +1441,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Charmander-B269",
    "idProduct": 273992,
    "guide": {
-    "avg": 2.06,
+    "avg": 1.14,
     "low": 0.19,
     "trend": 0.82,
     "avg1": 0.4,
@@ -1462,9 +1462,9 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Cubone-B270",
    "idProduct": 273993,
    "guide": {
-    "avg": 2.19,
+    "avg": 2.39,
     "low": 0.04,
-    "trend": 2.75,
+    "trend": 3.09,
     "avg1": 2.38,
     "avg7": 2.29,
     "avg30": 2.02
@@ -1483,12 +1483,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Diglett-B271",
    "idProduct": 273994,
    "guide": {
-    "avg": 0.38,
+    "avg": 0.36,
     "low": 0.02,
     "trend": 0.32,
-    "avg1": 0.48,
-    "avg7": 0.35,
-    "avg30": 0.39
+    "avg1": 0.2,
+    "avg7": 0.36,
+    "avg30": 0.38
    }
   },
   "base4-72": {
@@ -1504,7 +1504,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Doduo-B272",
    "idProduct": 273995,
    "guide": {
-    "avg": 0.36,
+    "avg": 0.39,
     "low": 0.02,
     "trend": 0.41,
     "avg1": 0.61,
@@ -1525,7 +1525,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Drowzee-B273",
    "idProduct": 273996,
    "guide": {
-    "avg": 0.48,
+    "avg": 0.56,
     "low": 0.05,
     "trend": 0.64,
     "avg1": 0.65,
@@ -1546,7 +1546,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Exeggcute-B274",
    "idProduct": 273997,
    "guide": {
-    "avg": 0.57,
+    "avg": 0.56,
     "low": 0.09,
     "trend": 0.45,
     "avg1": 0.4,
@@ -1567,7 +1567,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Gastly-B275",
    "idProduct": 273998,
    "guide": {
-    "avg": 0.67,
+    "avg": 0.69,
     "low": 0.03,
     "trend": 0.74,
     "avg1": 0.73,
@@ -1588,12 +1588,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Goldeen-B276",
    "idProduct": 273999,
    "guide": {
-    "avg": 0.29,
+    "avg": 0.34,
     "low": 0.03,
-    "trend": 0.33,
-    "avg1": 0.47,
-    "avg7": 0.36,
-    "avg30": 0.31
+    "trend": 0.41,
+    "avg1": 0.99,
+    "avg7": 0.38,
+    "avg30": 0.32
    }
   },
   "base4-77": {
@@ -1609,12 +1609,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Jigglypuff-B277",
    "idProduct": 274000,
    "guide": {
-    "avg": 2.17,
+    "avg": 0.78,
     "low": 0.05,
     "trend": 1.34,
-    "avg1": 0.83,
-    "avg7": 0.71,
-    "avg30": 1.58
+    "avg1": 0.55,
+    "avg7": 0.68,
+    "avg30": 1.57
    }
   },
   "base4-78": {
@@ -1630,12 +1630,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Machop-B278",
    "idProduct": 274001,
    "guide": {
-    "avg": 0.25,
+    "avg": 0.32,
     "low": 0.02,
-    "trend": 0.23,
-    "avg1": 0.62,
-    "avg7": 0.33,
-    "avg30": 0.34
+    "trend": 0.35,
+    "avg1": 1.49,
+    "avg7": 0.45,
+    "avg30": 0.36
    }
   },
   "base4-79": {
@@ -1651,7 +1651,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Magnemite-B279",
    "idProduct": 274002,
    "guide": {
-    "avg": 0.49,
+    "avg": 0.58,
     "low": 0.05,
     "trend": 0.66,
     "avg1": 0.65,
@@ -1672,7 +1672,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Meowth-B280",
    "idProduct": 274003,
    "guide": {
-    "avg": 0.56,
+    "avg": 0.6,
     "low": 0.1,
     "trend": 0.51,
     "avg1": 0.3,
@@ -1693,7 +1693,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Metapod-B281",
    "idProduct": 274004,
    "guide": {
-    "avg": 0.54,
+    "avg": 0.57,
     "low": 0.1,
     "trend": 0.47,
     "avg1": 0.7,
@@ -1714,7 +1714,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Nidoran-B282",
    "idProduct": 274005,
    "guide": {
-    "avg": 0.38,
+    "avg": 0.55,
     "low": 0.05,
     "trend": 0.51,
     "avg1": 1.07,
@@ -1735,12 +1735,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Nidoran-M-B283",
    "idProduct": 274006,
    "guide": {
-    "avg": 0.59,
+    "avg": 0.62,
     "low": 0.05,
-    "trend": 0.64,
-    "avg1": 0.95,
-    "avg7": 0.59,
-    "avg30": 0.58
+    "trend": 0.67,
+    "avg1": 0.55,
+    "avg7": 0.55,
+    "avg30": 0.56
    }
   },
   "base4-84": {
@@ -1756,7 +1756,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Onix-B284",
    "idProduct": 274007,
    "guide": {
-    "avg": 1.3,
+    "avg": 1.06,
     "low": 0.09,
     "trend": 1.11,
     "avg1": 0.75,
@@ -1779,10 +1779,10 @@
    "guide": {
     "avg": 0.45,
     "low": 0.1,
-    "trend": 0.34,
-    "avg1": 0.4,
-    "avg7": 0.41,
-    "avg30": 0.65
+    "trend": 0.36,
+    "avg1": 0.26,
+    "avg7": 0.38,
+    "avg30": 0.63
    }
   },
   "base4-86": {
@@ -1798,7 +1798,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Pidgey-B286",
    "idProduct": 274009,
    "guide": {
-    "avg": 0.58,
+    "avg": 0.49,
     "low": 0.2,
     "trend": 0.25,
     "avg1": 0.3,
@@ -1819,12 +1819,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Pikachu-B287",
    "idProduct": 274010,
    "guide": {
-    "avg": 3.45,
+    "avg": 3.42,
     "low": 0.5,
-    "trend": 3.02,
-    "avg1": 4.99,
-    "avg7": 3.74,
-    "avg30": 3.27
+    "trend": 2.71,
+    "avg1": 1.4,
+    "avg7": 3.45,
+    "avg30": 3.25
    }
   },
   "base4-88": {
@@ -1840,7 +1840,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Poliwag-B288",
    "idProduct": 274011,
    "guide": {
-    "avg": 0.39,
+    "avg": 0.42,
     "low": 0.02,
     "trend": 0.43,
     "avg1": 0.35,
@@ -1861,7 +1861,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Rattata-B289",
    "idProduct": 274012,
    "guide": {
-    "avg": 0.52,
+    "avg": 0.47,
     "low": 0.05,
     "trend": 0.5,
     "avg1": 0.58,
@@ -1882,7 +1882,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Rhyhorn-B290",
    "idProduct": 274013,
    "guide": {
-    "avg": 0.74,
+    "avg": 0.65,
     "low": 0.05,
     "trend": 0.51,
     "avg1": 0.88,
@@ -1903,12 +1903,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Sandshrew-B291",
    "idProduct": 274014,
    "guide": {
-    "avg": 0.47,
+    "avg": 0.52,
     "low": 0.05,
-    "trend": 0.61,
-    "avg1": 0.42,
-    "avg7": 0.46,
-    "avg30": 0.46
+    "trend": 0.59,
+    "avg1": 0.55,
+    "avg7": 0.44,
+    "avg30": 0.47
    }
   },
   "base4-92": {
@@ -1924,7 +1924,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Spearow-B292",
    "idProduct": 274015,
    "guide": {
-    "avg": 0.56,
+    "avg": 0.81,
     "low": 0.05,
     "trend": 0.83,
     "avg1": 0.75,
@@ -1945,12 +1945,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Squirtle-B293",
    "idProduct": 274016,
    "guide": {
-    "avg": 1.81,
+    "avg": 1.93,
     "low": 0.15,
-    "trend": 1.36,
-    "avg1": 0.49,
-    "avg7": 1,
-    "avg30": 1.66
+    "trend": 1.34,
+    "avg1": 2.25,
+    "avg7": 1.26,
+    "avg30": 1.74
    }
   },
   "base4-94": {
@@ -1987,7 +1987,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Staryu-B295",
    "idProduct": 274018,
    "guide": {
-    "avg": 0.32,
+    "avg": 0.36,
     "low": 0.04,
     "trend": 0.39,
     "avg1": 0.53,
@@ -2008,7 +2008,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Tangela-B296",
    "idProduct": 274019,
    "guide": {
-    "avg": 0.39,
+    "avg": 0.41,
     "low": 0.02,
     "trend": 0.48,
     "avg1": 0.3,
@@ -2050,7 +2050,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Voltorb-B298",
    "idProduct": 274021,
    "guide": {
-    "avg": 0.69,
+    "avg": 0.72,
     "low": 0.05,
     "trend": 0.55,
     "avg1": 0.4,
@@ -2071,7 +2071,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Vulpix-B299",
    "idProduct": 274022,
    "guide": {
-    "avg": 0.8,
+    "avg": 0.82,
     "low": 0.25,
     "trend": 0.68,
     "avg1": 0.98,
@@ -2092,10 +2092,10 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Weedle-B2100",
    "idProduct": 274023,
    "guide": {
-    "avg": 0.26,
+    "avg": 0.31,
     "low": 0.02,
-    "trend": 0.29,
-    "avg1": 0.47,
+    "trend": 0.28,
+    "avg1": 0.2,
     "avg7": 0.29,
     "avg30": 0.29
    }
@@ -2113,7 +2113,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Computer-Search-B2101",
    "idProduct": 274024,
    "guide": {
-    "avg": 2.26,
+    "avg": 1.96,
     "low": 0.5,
     "trend": 2.1,
     "avg1": 3.2,
@@ -2155,7 +2155,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Item-Finder-B2103",
    "idProduct": 274026,
    "guide": {
-    "avg": 8.64,
+    "avg": 9.19,
     "low": 4,
     "trend": 3.12,
     "avg1": 13,
@@ -2218,7 +2218,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Pokemon-Trader-B2106",
    "idProduct": 274029,
    "guide": {
-    "avg": 3.62,
+    "avg": 3.29,
     "low": 1,
     "trend": 3.63,
     "avg1": 1.33,
@@ -2260,7 +2260,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Super-Energy-Removal-B2108",
    "idProduct": 274031,
    "guide": {
-    "avg": 2.12,
+    "avg": 1.72,
     "low": 0.5,
     "trend": 1.92,
     "avg1": 1,
@@ -2281,12 +2281,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Defender-B2109",
    "idProduct": 274032,
    "guide": {
-    "avg": 0.34,
+    "avg": 0.4,
     "low": 0.05,
-    "trend": 0.29,
-    "avg1": 0.48,
+    "trend": 0.3,
+    "avg1": 0.28,
     "avg7": 0.43,
-    "avg30": 0.46
+    "avg30": 0.45
    }
   },
   "base4-110": {
@@ -2302,7 +2302,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Energy-Retrieval-B2110",
    "idProduct": 274033,
    "guide": {
-    "avg": 0.34,
+    "avg": 0.31,
     "low": 0.02,
     "trend": 0.19,
     "avg1": 0.3,
@@ -2365,12 +2365,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/PlusPower-B2113",
    "idProduct": 274036,
    "guide": {
-    "avg": 0.35,
+    "avg": 0.38,
     "low": 0.04,
-    "trend": 0.32,
-    "avg1": 0.38,
-    "avg7": 0.38,
-    "avg30": 0.41
+    "trend": 0.34,
+    "avg1": 0.3,
+    "avg7": 0.36,
+    "avg30": 0.39
    }
   },
   "base4-114": {
@@ -2430,10 +2430,10 @@
    "guide": {
     "avg": 1.08,
     "low": 0.19,
-    "trend": 0.81,
-    "avg1": 0.45,
-    "avg7": 0.98,
-    "avg30": 1.59
+    "trend": 0.71,
+    "avg1": 0.35,
+    "avg7": 0.93,
+    "avg30": 1.57
    }
   },
   "base4-117": {
@@ -2470,7 +2470,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Bill-B2118",
    "idProduct": 274041,
    "guide": {
-    "avg": 0.24,
+    "avg": 0.31,
     "low": 0.02,
     "trend": 0.32,
     "avg1": 0.33,
@@ -2491,12 +2491,12 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Energy-Removal-B2119",
    "idProduct": 274042,
    "guide": {
-    "avg": 0.27,
+    "avg": 0.24,
     "low": 0.02,
     "trend": 0.23,
-    "avg1": 0.3,
+    "avg1": 0.15,
     "avg7": 0.19,
-    "avg30": 0.24
+    "avg30": 0.23
    }
   },
   "base4-120": {
@@ -2512,7 +2512,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Gust-of-Wind-B2120",
    "idProduct": 274043,
    "guide": {
-    "avg": 0.16,
+    "avg": 0.26,
     "low": 0.02,
     "trend": 0.22,
     "avg1": 0.32,
@@ -2533,7 +2533,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Poke-Ball-B2121",
    "idProduct": 274044,
    "guide": {
-    "avg": 0.33,
+    "avg": 0.34,
     "low": 0.02,
     "trend": 0.31,
     "avg1": 0.55,
@@ -2554,7 +2554,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Potion-B2122",
    "idProduct": 274045,
    "guide": {
-    "avg": 0.13,
+    "avg": 0.23,
     "low": 0.02,
     "trend": 0.3,
     "avg1": 0.28,
@@ -2575,7 +2575,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Switch-B2123",
    "idProduct": 274046,
    "guide": {
-    "avg": 0.15,
+    "avg": 0.28,
     "low": 0.02,
     "trend": 0.24,
     "avg1": 0.54,
@@ -2598,10 +2598,10 @@
    "guide": {
     "avg": 2.44,
     "low": 0.5,
-    "trend": 2.47,
-    "avg1": 0.99,
-    "avg7": 2.4,
-    "avg30": 2.72
+    "trend": 2.28,
+    "avg1": 1.4,
+    "avg7": 2.17,
+    "avg30": 2.69
    }
   },
   "base4-125": {
@@ -2617,11 +2617,11 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Fighting-Energy-B2125",
    "idProduct": 274048,
    "guide": {
-    "avg": 0.13,
+    "avg": 0.18,
     "low": 0.02,
-    "trend": 0.26,
-    "avg1": 0.42,
-    "avg7": 0.27,
+    "trend": 0.27,
+    "avg1": 0.2,
+    "avg7": 0.26,
     "avg30": 0.17
    }
   },
@@ -2638,7 +2638,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Fire-Energy-B2126",
    "idProduct": 274049,
    "guide": {
-    "avg": 0.34,
+    "avg": 0.26,
     "low": 0.02,
     "trend": 0.27,
     "avg1": 0.1,
@@ -2659,10 +2659,10 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Grass-Energy-B2127",
    "idProduct": 274050,
    "guide": {
-    "avg": 0.09,
+    "avg": 0.11,
     "low": 0.02,
-    "trend": 0.14,
-    "avg1": 0.11,
+    "trend": 0.19,
+    "avg1": 0.5,
     "avg7": 0.12,
     "avg30": 0.1
    }
@@ -2680,7 +2680,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Lightning-Energy-B2128",
    "idProduct": 274051,
    "guide": {
-    "avg": 0.18,
+    "avg": 0.17,
     "low": 0.02,
     "trend": 0.15,
     "avg1": 0.1,
@@ -2701,7 +2701,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Psychic-Energy-B2129",
    "idProduct": 274052,
    "guide": {
-    "avg": 0.15,
+    "avg": 0.1,
     "low": 0.02,
     "trend": 0.14,
     "avg1": 0.07,
@@ -2722,7 +2722,7 @@
    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Base-Set-2/Water-Energy-B2130",
    "idProduct": 274053,
    "guide": {
-    "avg": 0.15,
+    "avg": 0.13,
     "low": 0.02,
     "trend": 0.26,
     "avg1": 0.06,
@@ -2732,6 +2732,6 @@
   }
  },
  "apiUpdatedAt": "2026-12-25T11:41:03+00:00",
- "guideCreatedAt": "2026-12-25T02:46:47+0100",
- "guideUpdatedAt": "2026-12-25T11:41:00+00:00"
+ "guideCreatedAt": "2026-12-26T02:44:40+0100",
+ "guideUpdatedAt": "2026-12-26T11:09:45+00:00"
 }
